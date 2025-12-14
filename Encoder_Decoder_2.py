@@ -147,3 +147,5 @@ def decoder(Message: str, PIN: int) -> str:
         Original_message += decoding(int(code))
         start = stop
     return Original_message
+
+#Trial
